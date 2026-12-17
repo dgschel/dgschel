@@ -32,6 +32,8 @@ One person submits a search. A colleague opens the shared link. Both see the res
 
 I connected the React widget to the portal's consent settings. After opt-in, it sends a search event to Azure Application Insights only when someone submits the form.
 
+`Azure Application Insights` `Power Pages`
+
 ## Independent projects
 
 **Insurance Portal**<br>
